@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products - E-Commerce</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f89c9c;
+  color: #333;
+}
+
+header {
+  background-color: #ed7373;
+  color: #fefdfd;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #f8e3e3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 40px 20px;
+}
+
+.category-section {
+  margin-bottom: 60px;
+}
+
+.category-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #444;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.product-card button {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.product-card button:hover {
+  background-color: #cc0000;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <h1>Our Latest Products</h1>
+    <nav>
+      <ul>
+        <li><a href="#men">Men</a></li>
+        <li><a href="#women">Women</a></li>
+        <li><a href="#children">Children</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MEN CATEGORY -->
+    <section id="men" class="category-section">
+      <h2>Men's Collection</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="images/1.jpg" alt="Men Product 1">
+          <h3>Men Jacket</h3>
+          <p>$49.99</p>
+          <button>Add to Cart</button>
+        </div>
+        <!-- Add more men products here -->
+      </div>
+    </section>
+
+    <!-- WOMEN CATEGORY -->
+    <section id="women" class="category-section">
+      <h2>Women's Collection</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="images/women1.jpg" alt="Women Product 1">
+          <h3>Women Dress</h3>
+          <p>$39.99</p>
+          <button>Add to Cart</button>
+        </div>
+        <!-- Add more women products here -->
+      </div>
+    </section>
+
+    <!-- CHILDREN CATEGORY -->
+    <section id="children" class="category-section">
+      <h2>Children's Collection</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="images/children1.jpg" alt="Children Product 1">
+          <h3>Kids Hoodie</h3>
+          <p>$29.99</p>
+          <button>Add to Cart</button>
+        </div>
+        <!-- Add more children products here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My E-Commerce. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

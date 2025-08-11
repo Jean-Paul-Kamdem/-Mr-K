@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="assets/css/login.css" />
+  <style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #A0E7E5, #FFAEBC, #B4F8C8);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Login Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  width: 100%;
+}
+
+/* Glass Login Card */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Title and Description */
+.login-card h2 {
+  margin-bottom: 0.5rem;
+  color: #2f2f2f;
+}
+
+.login-card p {
+  margin-bottom: 1.5rem;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+/* Input Labels */
+.login-card label {
+  display: block;
+  text-align: left;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Input Fields */
+.login-card input {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  background-color: rgba(255, 255, 255, 0.6);
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Buttons and Links */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.actions button {
+  background-color: #FF69B4;
+  border: none;
+  color: white;
+  padding: 0.7rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.actions button:hover {
+  background-color: #e357a8;
+}
+
+.actions a {
+  font-size: 0.85rem;
+  color: #333;
+  text-decoration: none;
+}
+
+/* Sign-up link */
+.signup-link {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.signup-link a {
+  color: #FF69B4;
+  font-weight: 600;
+  text-decoration: none;
+}
+  </style>
+</head>
+<body>
+  <div class="logi-container">
+    <form class="login-card">
+      <h2>Welcome Back</h2>
+      <p>Please login to your account</p>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="example@email.com" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="••••••••" required />
+
+      <div class="actions">
+        <button type="submit">Login</button>
+        <a href="#">Forgot Password?</a>
+      </div>
+
+      <p class="signup-link">Don't have an account? <a href="register.html">Sign Up</a></p>
+    </form>
+  </div>
+</body>
+</html>

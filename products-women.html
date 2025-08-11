@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Women's Products</title>
+    <link rel='stylesheet' href='assets/style.css'>
+     <style>
+       .product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.product-card {
+  width: 250px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+  background: white;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    transform: scale(1.05);
+
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.product-card button {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product-card button:disabled {
+  background-color: gray;
+} 
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+    <h1 class="logo">My E-Commerce</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products-men.html">Men</a></li>
+        <li><a href="products-women.html">Women</a></li>
+        <li><a href="products-children.html">Children</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <h2>Women's Products</h2>
+      <div class="product-card">
+  <img src="assets/images/22.jpg" alt="polover" />
+  <h3>Name: ROBE</h3>
+  <p class="price">Price: 6000</p>
+  <button class="add-to-cart-btn" data-product-id="102">Add to Cart</button>
+     </div>
+   
+    
+</body>
+
+</html>

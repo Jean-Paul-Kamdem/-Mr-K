@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <style>
+    /* Contact Page Container */
+.contact-container {
+  max-width: 700px;
+  margin: 2rem auto 4rem auto;
+  padding: 1rem 2rem;
+   background: linear-gradient(90deg, #e37386, #caf7f6);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  color: #222;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+.contact-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+  color: #333;
+  text-align: center;
+}
+
+.contact-container h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 0.6rem;
+  border-left: 5px solid #ff5e9c;
+  padding-left: 0.8rem;
+  color: #444;
+}
+
+/* Contact Info Section */
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info a {
+  color: #ff5e9c;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #2a2a2a;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 0.85rem;
+  background-color: #ff5e9c;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #e14c89;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .contact-container {
+    padding: 1rem;
+    margin: 1rem;
+  }
+}
+  </style>
+</head>
+
+<body>
+    <header class="navbar">
+    <h1 class="logo">My E-Commerce</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products-men.html">Men</a></li>
+        <li><a href="products-women.html">Women</a></li>
+        <li><a href="products-children.html">Children</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  <main class="contact-container">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Whether you have questions, feedback, or need support, our team is ready to assist.</p>
+
+    <section class="contact-info">
+      <h2>Get in Touch</h2>
+      <p><strong>Email:</strong> <a href="mailto:support@my-ecommerce.com">support@my-ecommerce.com</a></p>
+      <p><strong>Phone:</strong> +237 699562781/678752974</p>
+      <p><strong>Address:</strong> Still thinking, Suite 100, Yaounde, Cameroon</p>
+    </section>
+
+    <section class="contact-form-section">
+      <h2>Send Us a Message</h2>
+      <form class="contact-form">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="kamdem JP" required />
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="kamdem@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+</body>
+
+</html>
